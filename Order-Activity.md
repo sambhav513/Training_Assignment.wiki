@@ -78,7 +78,7 @@
 ![image](https://github.com/dextro19/Training_Assignment/assets/157474091/8d334db7-8201-40a4-bd58-231aecfaed51)
 
 ## Activity 2
-    
+
     Order Id: HWMDEMO1001
     Order Status: Approved
     Order Items: any two products from catalog.

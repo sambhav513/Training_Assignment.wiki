@@ -77,3 +77,25 @@
 ![image](https://github.com/dextro19/Training_Assignment/assets/157474091/c24a50fc-dbb8-41dd-982f-e67adb80b244)
 ![image](https://github.com/dextro19/Training_Assignment/assets/157474091/8d334db7-8201-40a4-bd58-231aecfaed51)
 
+## Activity 2
+    
+    Order Id: HWMDEMO1001
+    Order Status: Approved
+    Order Items: any two products from catalog.
+    Order Items Status: Approved
+    Customer Name: Mark Tailor
+    Shipping Address:
+    HotWax Media Inc.
+    136 S MAIN ST #A200
+    Salt Lake City, UT,USA
+    Zip: 84101
+    Phone: 877.736.4080
+    Email Address: mark.tailor@hotwaxmedia.com
+    Shipping Method: UPS Ground
+    Billing Method: Credit Card - Discover
+    Billing Address:
+    HotWax Media Inc.
+    136 S MAIN ST #A200
+    Salt Lake City, UT, USA
+    Zip: 84101
+    Phone: 877.736.4080

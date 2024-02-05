@@ -99,3 +99,36 @@
     Salt Lake City, UT, USA
     Zip: 84101
     Phone: 877.736.4080
+
+###XML Code
+```xml
+<entity-engine-xml>
+
+<OrderHeader createdBy="dextro" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1001" orderName="New Sales Order" orderTypeId="SALES_ORDER" salesChannelEnumId="UNKNWN_SALES_CHANNEL" statusId="ORDER_APPROVED"/>
+
+<OrderRole orderId="HWMDEMO1001" partyId="ofbizSam" roleTypeId="CUSTOMER"/> 
+
+<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="NIT Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00002" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="DemoCatalog" productId="GZ-1005" quantity="25.000000" statusId="ITEM_APPROVED" unitListPrice="48.000" unitPrice="47.990"/> 
+
+<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="Purple Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00001" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="TestCatalog" productId="GZ-5005" quantity="29.000000" statusId="ITEM_APPROVED" unitListPrice="40.000" unitPrice="47.990"/> 
+
+<OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="SHIPPING_LOCATION" orderId="HWMDEMO1001"/>
+
+<OrderContactMech contactMechId="phoneSam" contactMechPurposeTypeId="PHONE_BILLING" orderId="HWMDEMO1001"/>
+
+<OrderContactMech contactMechId="emailSam" contactMechPurposeTypeId="ORDER_EMAIL" orderId="HWMDEMO1001"/> 
+
+<OrderItemShipGroup carrierPartyId="UPS" carrierRoleTypeId="CARRIER" contactMechId="ShipSamAdd" isGift="N" maySplit="N" orderId="HWMDEMO1001" shipGroupSeqId="00001" shipmentMethodTypeId="GROUND"/>
+<OrderItemShipGroupAssoc orderId="HWMDEMO1001" orderItemSeqId="00001" quantity="2.000000" shipGroupSeqId="00001"/>
+
+<CreditCard cardType="DISCOVER" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CreditSam"/>
+<OrderPaymentPreference createdByUserLogin="dextro" orderId="HWMDEMO1001" orderPaymentPreferenceId="samPref" paymentMethodId="CreditSam" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_AUTHORIZED"/>
+
+<OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="BILLING_LOCATION" orderId="HWMDEMO1001"/>
+
+</entity-engine-xml>
+```
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/8fe4fd9a-8ad0-46c7-b04c-44bf90e31f40)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/d338aa36-4ac4-49a5-9c62-df2c07c2425f)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/0c1d9739-6435-479e-857e-81aed342e83a)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/7ab24501-cf26-4fce-a145-bb465c57c3ab)

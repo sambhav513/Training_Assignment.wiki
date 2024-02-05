@@ -1,0 +1,80 @@
+## Activity 1
+
+    Order Id: HWMDEMO1000
+    Order Status: Created
+    Order Items: any two products from catalog.
+    Order Items Status: Created
+    Customer Name: Mark Tailor
+    Shipping Address:
+    HotWax Media Inc.
+    136 S MAIN ST #A200
+    Salt Lake City, UT, USA
+    Zip: 84101
+    Phone: 877.736.4080
+    Email Address: mark.tailor@hotwaxmedia.com
+    Shipping Method: UPS Ground
+    Billing Method: Credit Card - Visa 4111 1111 1111 1111
+    Billing Address:
+    HotWax Media Inc.
+    136 S MAIN ST #A200
+    Salt Lake City, UT, USA
+    Zip: 84101
+    Phone: 877.736.4080
+
+### XML Code
+```xml
+<entity-engine-xml>
+
+<Party partyId="ofbizSam" partyTypeId="PERSON"/>
+
+<Person firstName="Mark" gender="M" lastName="Tailor" partyId="ofbizSam"/> 
+
+<PartyRole partyId="ofbizSam" roleTypeId="CUSTOMER"/>
+
+<UserLogin currentPassword="!@#$%" partyId="ofbizSam" passwordHint="12345" requirePasswordChange="N" userLoginId="dextro"/>
+
+<OrderHeader createdBy="dextro" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1000" orderName="New Sales Order" orderTypeId="SALES_ORDER" salesChannelEnumId="UNKNWN_SALES_CHANNEL" statusId="ORDER_CREATED"/>
+
+<OrderRole orderId="HWMDEMO1000" partyId="ofbizSam" roleTypeId="CUSTOMER"/> 
+
+<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="Square Gizmo" orderId="HWMDEMO1000" orderItemSeqId="00001" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="DemoCatalog" productId="GZ-2002" quantity="20.000000" statusId="ITEM_CREATED" unitListPrice="48.000" unitPrice="47.990"/> 
+
+<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="Rainbow Gizmo" orderId="HWMDEMO1000" orderItemSeqId="00002" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="DemoCatalog" productId="GZ-1004" quantity="43.000000" statusId="ITEM_CREATED" unitListPrice="24.99" unitPrice="25.99"/>
+
+<ContactMech contactMechId="ShipSamAdd" contactMechTypeId="POSTAL_ADDRESS" /> 
+<PostalAddress address1="136 S MAIN ST #A200" address2="Salt Lake City" contactMechId="ShipSamAdd" countryGeoId="USA"" postalCode="84101" stateProvinceGeoId="UT" toName="HotWax Media Inc."/>
+<PartyContactMech contactMechId="ShipSamAdd" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/>
+<PartyContactMechPurpose contactMechId="ShipSamAdd" contactMechPurposeTypeId="SHIPPING_LOCATION" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/>
+</entity-engine-xml>
+<OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="SHIPPING_LOCATION" orderId="HWMDEMO1000"/>
+
+<ContactMech contactMechId="phoneSam" contactMechTypeId="TELECOM_NUMBER" /> 
+<TelecomNumber areaCode="877" contactMechId="phoneSam" contactNumber="7364080" countryCode="+91" />
+<PartyContactMech contactMechId="phoneSam" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/> 
+<PartyContactMechPurpose contactMechId="phoneSam" contactMechPurposeTypeId="PHONE_BILLING" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/> 
+<OrderContactMech contactMechId="phoneSam" contactMechPurposeTypeId="PHONE_BILLING" orderId="HWMDEMO1000"/>
+
+<ContactMech contactMechId="emailSam" contactMechTypeId="EMAIL_ADDRESS" infoString="mark.tailor@hotwaxmedia.com" />
+<OrderContactMech contactMechId="emailSam" contactMechPurposeTypeId="ORDER_EMAIL" orderId="HWMDEMO1000"/> 
+<PartyContactMech contactMechId="emailSam" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/>
+
+<OrderItemShipGroup carrierPartyId="UPS" carrierRoleTypeId="CARRIER" contactMechId="ShipSamAdd" isGift="N" maySplit="N" orderId="HWMDEMO1000" shipGroupSeqId="00001" shipmentMethodTypeId="GROUND"/>
+<OrderItemShipGroupAssoc orderId="HWMDEMO1000" orderItemSeqId="00001" quantity="2.000000" shipGroupSeqId="00001"/>
+
+<PaymentMethod partyId="ofbizSam" paymentMethodId="CreditSam" paymentMethodTypeId="CREDIT_CARD"/> 
+<CreditCard cardNumber="4111111111111111" cardType="CCT_VISA" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CreditSam"/>
+<OrderPaymentPreference createdByUserLogin="dextro" orderId="HWMDEMO1000" orderPaymentPreferenceId="samPref" paymentMethodId="CreditSam" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_AUTHORIZED"/>
+
+<PartyContactMechPurpose contactMechId="ShipSamAdd" contactMechPurposeTypeId="BILLING_LOCATION" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/>
+<OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="BILLING_LOCATION" orderId="HWMDEMO1000"/>
+
+</entity-engine-xml>
+```
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/07da9cc6-d9e1-4048-a707-b4de5e634983)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/11fe9e16-bebd-4767-9652-2a380f594d9e)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/6569d176-e255-4a5f-a191-5db911407cf0)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/c9fd9091-dc38-44fc-bcae-784ac573d500)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/30a99432-b784-4526-92ce-0a042ef045aa)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/c24a50fc-dbb8-41dd-982f-e67adb80b244)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/8d334db7-8201-40a4-bd58-231aecfaed51)
+

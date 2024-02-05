@@ -45,7 +45,6 @@
 <PostalAddress address1="136 S MAIN ST #A200" address2="Salt Lake City" contactMechId="ShipSamAdd" countryGeoId="USA"" postalCode="84101" stateProvinceGeoId="UT" toName="HotWax Media Inc."/>
 <PartyContactMech contactMechId="ShipSamAdd" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/>
 <PartyContactMechPurpose contactMechId="ShipSamAdd" contactMechPurposeTypeId="SHIPPING_LOCATION" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/>
-</entity-engine-xml>
 <OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="SHIPPING_LOCATION" orderId="HWMDEMO1000"/>
 
 <ContactMech contactMechId="phoneSam" contactMechTypeId="TELECOM_NUMBER" /> 

@@ -42,7 +42,7 @@
 <OrderItem isModifiedPrice="N" isPromo="N" itemDescription="Rainbow Gizmo" orderId="HWMDEMO1000" orderItemSeqId="00002" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="DemoCatalog" productId="GZ-1004" quantity="43.000000" statusId="ITEM_CREATED" unitListPrice="24.99" unitPrice="25.99"/>
 
 <ContactMech contactMechId="ShipSamAdd" contactMechTypeId="POSTAL_ADDRESS" /> 
-<PostalAddress address1="136 S MAIN ST #A200" address2="Salt Lake City" contactMechId="ShipSamAdd" countryGeoId="USA"" postalCode="84101" stateProvinceGeoId="UT" toName="HotWax Media Inc."/>
+<PostalAddress address1="136 S MAIN ST #A200" address2="Salt Lake City" contactMechId="ShipSamAdd" countryGeoId="USA" postalCode="84101" stateProvinceGeoId="UT" toName="HotWax Media Inc."/>
 <PartyContactMech contactMechId="ShipSamAdd" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/>
 <PartyContactMechPurpose contactMechId="ShipSamAdd" contactMechPurposeTypeId="SHIPPING_LOCATION" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/>
 <OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="SHIPPING_LOCATION" orderId="HWMDEMO1000"/>

@@ -197,3 +197,68 @@
 ![image](https://github.com/dextro19/Training_Assignment/assets/157474091/4b3d28b2-5605-4198-86d8-55431abbdb9d)
 ![image](https://github.com/dextro19/Training_Assignment/assets/157474091/e2e49049-0269-4f00-b961-42d829f6cf97)
 ![image](https://github.com/dextro19/Training_Assignment/assets/157474091/7fc5c63b-8012-4068-9559-5b9d86f03ceb)
+
+## Activity 4
+
+    Order Id: HWMDEMO1001
+    Order Status: Completed
+    Order Items: any two products from catalog.
+    Order Items Status: Completed
+    Customer Name: Mark Tailor
+    Shipping Address:
+    HotWax Media Inc.
+    307 W 200 S
+    Suite 4003
+    Salt Lake City, UT
+    Zip: 84101
+    Phone: 888.405.2667
+    Email Address: mark.tailor@hotwaxmedia.com
+    Shipping Method: UPS Ground
+    Billing Method: Credit Card - AMEX
+    Billing Address:
+    HotWax Media Inc.
+    307 W 200 S
+    Suite 4003
+    Salt Lake City, UT
+    Zip: 84101
+    Phone: 888.405.2667
+
+    OrderShipment:
+
+    shipmentId: HwmDemo1000
+
+### XML Code
+```xml
+<entity-engine-xml>
+
+<OrderHeader createdBy="dextro" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1001" orderName="New Sales Order" orderTypeId="SALES_ORDER" salesChannelEnumId="UNKNWN_SALES_CHANNEL" statusId="ORDER_COMPLETED"/>
+
+<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="NIT Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00002" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="DemoCatalog" productId="GZ-1005" quantity="25.000000" statusId="ITEM_COMPLETED" unitListPrice="48.000" unitPrice="47.990"/> 
+
+<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="Purple Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00001" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="TestCatalog" productId="GZ-5005" quantity="29.000000" statusId="ITEM_COMPLETED" unitListPrice="40.000" unitPrice="47.990"/> 
+
+<ContactMech contactMechId="ShipSamAdd2" contactMechTypeId="POSTAL_ADDRESS" /> 
+<PostalAddress address1="307 W 200 S Suite 4003" address2="Salt Lake City" contactMechId="ShipSamAdd2" countryGeoId="USA" postalCode="84101" stateProvinceGeoId="UT" toName="HotWax Media Inc."/>
+<OrderContactMech contactMechId="ShipSamAdd2" contactMechPurposeTypeId="SHIPPING_LOCATION" orderId="HWMDEMO1001"/>
+
+<ContactMech contactMechId="phoneSam2" contactMechTypeId="TELECOM_NUMBER" /> 
+<TelecomNumber areaCode="888" contactMechId="phoneSam2" contactNumber="4052667" countryCode="+91" />
+<OrderContactMech contactMechId="phoneSam2" contactMechPurposeTypeId="PHONE_BILLING" orderId="HWMDEMO1001"/>
+
+<CreditCard cardType="AMEX" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CreditSam"/>
+<OrderPaymentPreference createdByUserLogin="dextro" orderId="HWMDEMO1001" orderPaymentPreferenceId="samPref" paymentMethodId="CreditSam" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_AUTHORIZED"/>
+
+<OrderContactMech contactMechId="ShipSamAdd2" contactMechPurposeTypeId="BILLING_LOCATION" orderId="HWMDEMO1001"/>
+
+ <Shipment createdDate="2024-02-05 00:00:00.0" destinationContactMechId="ShipSamAdd2" destinationTelecomNumberId="phoneSam2" estimatedShipCost="12.10" primaryOrderId="HWMDEMO1001" primaryShipGroupSeqId="00001" shipmentId="HwmDemo1000" shipmentTypeId="SALES_SHIPMENT" statusId="SHIPMENT_SHIPPED"/>
+
+<OrderShipment orderId="HWMDEMO1001" orderItemSeqId="00001" quantity="20.000000" shipGroupSeqId="00001" shipmentId="HwmDemo1000" shipmentItemSeqId="00001"/> 
+
+</entity-engine-xml>
+```
+#### Activity 4 Images
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/7c66ce09-d1e0-4a7c-a3a1-d5deacc2ed1f)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/af95d07a-c243-4b8b-b155-01145f5e6bbc)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/e4c0d3cb-01a7-4a97-b6aa-18d55d2c9dcb)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/385dba5f-e29d-4418-98c6-2a3b8c6b3348)
+

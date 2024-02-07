@@ -258,6 +258,7 @@
 ```
 #### Activity 4 Images
 ![image](https://github.com/dextro19/Training_Assignment/assets/157474091/7c66ce09-d1e0-4a7c-a3a1-d5deacc2ed1f)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/df0fe44a-5961-429e-8210-02da8f8bac29)
 ![image](https://github.com/dextro19/Training_Assignment/assets/157474091/af95d07a-c243-4b8b-b155-01145f5e6bbc)
 ![image](https://github.com/dextro19/Training_Assignment/assets/157474091/e4c0d3cb-01a7-4a97-b6aa-18d55d2c9dcb)
 ![image](https://github.com/dextro19/Training_Assignment/assets/157474091/385dba5f-e29d-4418-98c6-2a3b8c6b3348)

@@ -196,11 +196,12 @@
 ```
 #### Activity 3 Images
 
-![image](https://github.com/dextro19/Training_Assignment/assets/157474091/b5d7f042-d2de-440b-b373-3e2b9df34880)
-![image](https://github.com/dextro19/Training_Assignment/assets/157474091/5cd33396-cbc0-4ed4-8b6c-e6ac68392482)
-![image](https://github.com/dextro19/Training_Assignment/assets/157474091/4b3d28b2-5605-4198-86d8-55431abbdb9d)
-![image](https://github.com/dextro19/Training_Assignment/assets/157474091/e2e49049-0269-4f00-b961-42d829f6cf97)
-![image](https://github.com/dextro19/Training_Assignment/assets/157474091/7fc5c63b-8012-4068-9559-5b9d86f03ceb)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/562dc1db-d9c5-4539-bda8-9f8979a9ce9a)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/418d02af-fb1b-4fd1-97a9-bfde70fc03f8)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/ff2bf0c3-9777-409a-997d-5168dd16ce49)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/029c072a-7963-45cc-8766-1d1ca7dff0fb)
+![image](https://github.com/dextro19/Training_Assignment/assets/157474091/53c50f94-7bfa-4ea3-a1cc-18af7c49b4c3)
+
 
 ## Activity 4
 

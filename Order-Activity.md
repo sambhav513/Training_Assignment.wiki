@@ -173,9 +173,9 @@
 
 <OrderRole orderId="HWMDEMO1002" partyId="ofbizSam" roleTypeId="CUSTOMER"/> 
 
-<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="NIT Gizmo" orderId="HWMDEMO1002" orderItemSeqId="00002" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="DemoCatalog" productId="GZ-1005" quantity="25.000000" statusId="ITEM_CANCELLED" unitListPrice="48.000" unitPrice="47.990"/> 
+<OrderItem itemDescription="Purple Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00001" productId="GZ-5005" quantity="1.00" statusId="ITEM_CANCELLED" unitListPrice="40.000" unitPrice="47.990"/>
 
-<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="Purple Gizmo" orderId="HWMDEMO1002" orderItemSeqId="00001" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="TestCatalog" productId="GZ-5005" quantity="29.000000" statusId="ITEM_CANCELLED" unitListPrice="40.000" unitPrice="47.990"/> 
+<OrderItem itemDescription="NIT Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00002" productId="GZ-1005" quantity="1.00" statusId="ITEM_CANCELLED" unitListPrice="48.000" unitPrice="47.990"/>  
 
 <OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="SHIPPING_LOCATION" orderId="HWMDEMO1002"/>
 
@@ -183,11 +183,12 @@
 
 <OrderContactMech contactMechId="emailSam" contactMechPurposeTypeId="ORDER_EMAIL" orderId="HWMDEMO1002"/> 
 
-<OrderItemShipGroup carrierPartyId="FEDEX" carrierRoleTypeId="CARRIER" contactMechId="ShipSamAdd" isGift="N" maySplit="N" orderId="HWMDEMO1002" shipGroupSeqId="00001" shipmentMethodTypeId="GROUND"/>
-<OrderItemShipGroupAssoc orderId="HWMDEMO1002" orderItemSeqId="00001" quantity="20.000000" shipGroupSeqId="00001"/>
+<OrderItemShipGroup carrierPartyId="FEDEX" carrierRoleTypeId="CARRIER" contactMechId="ShipSamAdd" orderId="HWMDEMO1002" shipGroupSeqId="00001" shipmentMethodTypeId="GROUND"/>
+<OrderItemShipGroupAssoc orderId="HWMDEMO1002" orderItemSeqId="00001" quantity="1.00" shipGroupSeqId="00001"/>
+<OrderItemShipGroupAssoc orderId="HWMDEMO1002" orderItemSeqId="00002" quantity="1.00" shipGroupSeqId="00001"/>
 
 <PaymentMethod partyId="ofbizSam" paymentMethodId="CashSam" paymentMethodTypeId="CASH"/> 
-<OrderPaymentPreference createdByUserLogin="dextro" orderId="HWMDEMO1002" orderPaymentPreferenceId="samPref2" paymentMethodId="CashSam" paymentMethodTypeId="CASH" />
+<OrderPaymentPreference orderId="HWMDEMO1002" orderPaymentPreferenceId="samPref3" paymentMethodId="CashSam" paymentMethodTypeId="CASH" statusId="PAYMENT_NOT_RECEIVED"/>
 
 <OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="BILLING_LOCATION" orderId="HWMDEMO1002"/>
 

@@ -236,28 +236,38 @@
 ```xml
 <entity-engine-xml>
 
-<OrderHeader createdBy="dextro" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1001" orderName="New Sales Order" orderTypeId="SALES_ORDER" salesChannelEnumId="UNKNWN_SALES_CHANNEL" statusId="ORDER_COMPLETED"/>
+<OrderHeader currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1003" orderName="New Sales Order" orderTypeId="SALES_ORDER" statusId="ORDER_COMPLETED"/>
 
-<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="NIT Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00002" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="DemoCatalog" productId="GZ-1005" quantity="25.000000" statusId="ITEM_COMPLETED" unitListPrice="48.000" unitPrice="47.990"/> 
+<OrderRole orderId="HWMDEMO1003" partyId="ofbizSam" roleTypeId="CUSTOMER"/> 
 
-<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="Purple Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00001" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="TestCatalog" productId="GZ-5005" quantity="29.000000" statusId="ITEM_COMPLETED" unitListPrice="40.000" unitPrice="47.990"/> 
+<OrderItem itemDescription="Purple Gizmo" orderId="HWMDEMO1003" orderItemSeqId="00001" productId="GZ-5005" quantity="1.00" statusId="ITEM_COMPLETED" unitListPrice="40.000" unitPrice="47.990"/>
+
+<OrderItem itemDescription="NIT Gizmo" orderId="HWMDEMO1003" orderItemSeqId="00002" productId="GZ-1005" quantity="1.00" statusId="ITEM_COMPLETED" unitListPrice="48.000" unitPrice="47.990"/>  
 
 <ContactMech contactMechId="ShipSamAdd2" contactMechTypeId="POSTAL_ADDRESS" /> 
 <PostalAddress address1="307 W 200 S Suite 4003" address2="Salt Lake City" contactMechId="ShipSamAdd2" countryGeoId="USA" postalCode="84101" stateProvinceGeoId="UT" toName="HotWax Media Inc."/>
-<OrderContactMech contactMechId="ShipSamAdd2" contactMechPurposeTypeId="SHIPPING_LOCATION" orderId="HWMDEMO1001"/>
+<OrderContactMech contactMechId="ShipSamAdd2" contactMechPurposeTypeId="SHIPPING_LOCATION" orderId="HWMDEMO1003"/>
 
 <ContactMech contactMechId="phoneSam2" contactMechTypeId="TELECOM_NUMBER" /> 
 <TelecomNumber areaCode="888" contactMechId="phoneSam2" contactNumber="4052667" countryCode="+91" />
-<OrderContactMech contactMechId="phoneSam2" contactMechPurposeTypeId="PHONE_BILLING" orderId="HWMDEMO1001"/>
+<OrderContactMech contactMechId="phoneSam2" contactMechPurposeTypeId="PHONE_BILLING" orderId="HWMDEMO1003"/>
 
-<CreditCard cardType="AMEX" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CreditSam"/>
-<OrderPaymentPreference createdByUserLogin="dextro" orderId="HWMDEMO1001" orderPaymentPreferenceId="samPref" paymentMethodId="CreditSam" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_SETTLED"/>
+<OrderContactMech contactMechId="emailSam" contactMechPurposeTypeId="ORDER_EMAIL" orderId="HWMDEMO1003"/> 
 
-<OrderContactMech contactMechId="ShipSamAdd2" contactMechPurposeTypeId="BILLING_LOCATION" orderId="HWMDEMO1001"/>
+<OrderItemShipGroup carrierPartyId="UPS" carrierRoleTypeId="CARRIER" contactMechId="ShipSamAdd2" orderId="HWMDEMO1003" shipGroupSeqId="00001" shipmentMethodTypeId="GROUND"/>
+<OrderItemShipGroupAssoc orderId="HWMDEMO1003" orderItemSeqId="00001" quantity="1.00" shipGroupSeqId="00001"/>
+<OrderItemShipGroupAssoc orderId="HWMDEMO1003" orderItemSeqId="00002" quantity="1.00" shipGroupSeqId="00001"/>
 
- <Shipment createdDate="2024-02-05 00:00:00.0" destinationContactMechId="ShipSamAdd2" destinationTelecomNumberId="phoneSam2" estimatedShipCost="12.10" primaryOrderId="HWMDEMO1001" primaryShipGroupSeqId="00001" shipmentId="HwmDemo1000" shipmentTypeId="SALES_SHIPMENT" statusId="SHIPMENT_SHIPPED"/>
+<PaymentMethod partyId="ofbizSam" paymentMethodId="CreditAmex" paymentMethodTypeId="CREDIT_CARD"/> 
+<CreditCard cardType="AMEX" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CreditAmex"/>
+<OrderPaymentPreference orderId="HWMDEMO1003" orderPaymentPreferenceId="samAmex" paymentMethodId="CreditAmex" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_SETTLED"/>
 
-<OrderShipment orderId="HWMDEMO1001" orderItemSeqId="00001" quantity="20.000000" shipGroupSeqId="00001" shipmentId="HwmDemo1000" shipmentItemSeqId="00001"/> 
+<OrderContactMech contactMechId="ShipSamAdd2" contactMechPurposeTypeId="BILLING_LOCATION" orderId="HWMDEMO1003"/>
+
+<Shipment createdDate="2024-02-05 00:00:00.0" destinationContactMechId="ShipSamAdd2" destinationTelecomNumberId="phoneSam2" primaryOrderId="HWMDEMO1003" primaryShipGroupSeqId="00001" shipmentId="HwmDemo1000" shipmentTypeId="SALES_SHIPMENT" statusId="SHIPMENT_SHIPPED"/>
+
+<OrderShipment orderId="HWMDEMO1003" orderItemSeqId="00001" quantity="1.000000" shipGroupSeqId="00001" shipmentId="HwmDemo1000"/>
+<OrderShipment orderId="HWMDEMO1003" orderItemSeqId="00002" quantity="1.000000" shipGroupSeqId="00001" shipmentId="HwmDemo1000"/> 
 
 </entity-engine-xml>
 ```

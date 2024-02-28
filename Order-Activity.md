@@ -173,9 +173,9 @@
 
 <OrderRole orderId="HWMDEMO1002" partyId="ofbizSam" roleTypeId="CUSTOMER"/> 
 
-<OrderItem itemDescription="Purple Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00001" productId="GZ-5005" quantity="1.00" statusId="ITEM_CANCELLED" unitListPrice="40.000" unitPrice="47.990"/>
+<OrderItem itemDescription="Purple Gizmo" orderId="HWMDEMO1002" orderItemSeqId="00001" productId="GZ-5005" quantity="1.00" statusId="ITEM_CANCELLED" unitListPrice="40.000" unitPrice="47.990"/>
 
-<OrderItem itemDescription="NIT Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00002" productId="GZ-1005" quantity="1.00" statusId="ITEM_CANCELLED" unitListPrice="48.000" unitPrice="47.990"/>  
+<OrderItem itemDescription="NIT Gizmo" orderId="HWMDEMO1002" orderItemSeqId="00002" productId="GZ-1005" quantity="1.00" statusId="ITEM_CANCELLED" unitListPrice="48.000" unitPrice="47.990"/>  
 
 <OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="SHIPPING_LOCATION" orderId="HWMDEMO1002"/>
 

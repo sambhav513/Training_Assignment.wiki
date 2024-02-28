@@ -266,6 +266,9 @@
 
 <Shipment createdDate="2024-02-05 00:00:00.0" destinationContactMechId="ShipSamAdd2" destinationTelecomNumberId="phoneSam2" primaryOrderId="HWMDEMO1003" primaryShipGroupSeqId="00001" shipmentId="HwmDemo1000" shipmentTypeId="SALES_SHIPMENT" statusId="SHIPMENT_SHIPPED"/>
 
+<ShipmentItem productId="GZ-5005" quantity="1.000000" shipmentId="HwmDemo1000" shipmentItemSeqId="00001"/>
+<ShipmentItem productId="GZ-1005" quantity="1.000000" shipmentId="HwmDemo1000" shipmentItemSeqId="00002"/> 
+
 <OrderShipment orderId="HWMDEMO1003" orderItemSeqId="00001" quantity="1.000000" shipGroupSeqId="00001" shipmentId="HwmDemo1000"/>
 <OrderShipment orderId="HWMDEMO1003" orderItemSeqId="00002" quantity="1.000000" shipGroupSeqId="00001" shipmentId="HwmDemo1000"/> 
 

@@ -31,7 +31,7 @@
 
 <PartyRole partyId="ofbizSam" roleTypeId="CUSTOMER"/>
 
-<OrderHeader currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1000" orderName="New Sales Order" orderTypeId="SALES_ORDER" salesChannelEnumId="UNKNWN_SALES_CHANNEL" statusId="ORDER_CREATED"/>
+<OrderHeader currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1000" orderName="New Sales Order" orderTypeId="SALES_ORDER" statusId="ORDER_CREATED"/>
 
 <OrderRole orderId="HWMDEMO1000" partyId="ofbizSam" roleTypeId="CUSTOMER"/> 
 
@@ -48,7 +48,7 @@
 <ContactMech contactMechId="phoneSam" contactMechTypeId="TELECOM_NUMBER" /> 
 <TelecomNumber areaCode="877" contactMechId="phoneSam" contactNumber="7364080" countryCode="+91" />
 <PartyContactMech contactMechId="phoneSam" fromDate="2024-02-04 00:00:00.0" partyId="ofbizSam"/>  
-<OrderContactMech contactMechId="phoneSam" orderId="HWMDEMO1000"/>
+<OrderContactMech contactMechId="phoneSam" contactMechPurposeTypeId="PHONE_BILLING" orderId="HWMDEMO1000"/>
 
 <ContactMech contactMechId="emailSam" contactMechTypeId="EMAIL_ADDRESS" infoString="mark.tailor@hotwaxmedia.com" />
 <OrderContactMech contactMechId="emailSam" contactMechPurposeTypeId="ORDER_EMAIL" orderId="HWMDEMO1000"/> 
@@ -105,13 +105,13 @@
 ```xml
 <entity-engine-xml>
 
-<OrderHeader createdBy="dextro" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1001" orderName="New Sales Order" orderTypeId="SALES_ORDER" salesChannelEnumId="UNKNWN_SALES_CHANNEL" statusId="ORDER_APPROVED"/>
+<OrderHeader currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1001" orderName="New Sales Order" orderTypeId="SALES_ORDER" statusId="ORDER_APPROVED"/>
 
 <OrderRole orderId="HWMDEMO1001" partyId="ofbizSam" roleTypeId="CUSTOMER"/> 
 
-<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="NIT Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00002" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="DemoCatalog" productId="GZ-1005" quantity="25.000000" statusId="ITEM_APPROVED" unitListPrice="48.000" unitPrice="47.990"/> 
+<OrderItem itemDescription="Purple Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00001" productId="GZ-5005" quantity="1.00" statusId="ITEM_APPROVED" unitListPrice="40.000" unitPrice="47.990"/>
 
-<OrderItem isModifiedPrice="N" isPromo="N" itemDescription="Purple Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00001" orderItemTypeId="PRODUCT_ORDER_ITEM" prodCatalogId="TestCatalog" productId="GZ-5005" quantity="29.000000" statusId="ITEM_APPROVED" unitListPrice="40.000" unitPrice="47.990"/> 
+<OrderItem itemDescription="NIT Gizmo" orderId="HWMDEMO1001" orderItemSeqId="00002" productId="GZ-1005" quantity="1.00" statusId="ITEM_APPROVED" unitListPrice="48.000" unitPrice="47.990"/>  
 
 <OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="SHIPPING_LOCATION" orderId="HWMDEMO1001"/>
 
@@ -119,11 +119,13 @@
 
 <OrderContactMech contactMechId="emailSam" contactMechPurposeTypeId="ORDER_EMAIL" orderId="HWMDEMO1001"/> 
 
-<OrderItemShipGroup carrierPartyId="UPS" carrierRoleTypeId="CARRIER" contactMechId="ShipSamAdd" isGift="N" maySplit="N" orderId="HWMDEMO1001" shipGroupSeqId="00001" shipmentMethodTypeId="GROUND"/>
-<OrderItemShipGroupAssoc orderId="HWMDEMO1001" orderItemSeqId="00001" quantity="2.000000" shipGroupSeqId="00001"/>
+<OrderItemShipGroup carrierPartyId="UPS" carrierRoleTypeId="CARRIER" contactMechId="ShipSamAdd" orderId="HWMDEMO1001" shipGroupSeqId="00001" shipmentMethodTypeId="GROUND"/>
+<OrderItemShipGroupAssoc orderId="HWMDEMO1001" orderItemSeqId="00001" quantity="1.00" shipGroupSeqId="00001"/>
+<OrderItemShipGroupAssoc orderId="HWMDEMO1001" orderItemSeqId="00002" quantity="1.00" shipGroupSeqId="00001"/>
 
-<CreditCard cardType="DISCOVER" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CreditSam"/>
-<OrderPaymentPreference createdByUserLogin="dextro" orderId="HWMDEMO1001" orderPaymentPreferenceId="samPref" paymentMethodId="CreditSam" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_AUTHORIZED"/>
+<PaymentMethod partyId="ofbizSam" paymentMethodId="CreditSam2" paymentMethodTypeId="CREDIT_CARD"/> 
+<CreditCard cardType="DISCOVER" expireDate="02/2100" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="CreditSam2"/>
+<OrderPaymentPreference orderId="HWMDEMO1001" orderPaymentPreferenceId="samPref2" paymentMethodId="CreditSam2" paymentMethodTypeId="CREDIT_CARD" statusId="PAYMENT_SETTLED"/>
 
 <OrderContactMech contactMechId="ShipSamAdd" contactMechPurposeTypeId="BILLING_LOCATION" orderId="HWMDEMO1001"/>
 
@@ -139,7 +141,7 @@
 
 ## Activity 3
 
-    Order Id: HWMDEMO1001
+    Order Id: HWMDEMO1002
     Order Status: Cancelled
     Order Items: any two products from catalog.
     Order Items Status: Cancelled
@@ -164,7 +166,7 @@
 ```xml
 <entity-engine-xml>
 
-<OrderHeader createdBy="dextro" currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1002" orderName="New Sales Order" orderTypeId="SALES_ORDER" salesChannelEnumId="UNKNWN_SALES_CHANNEL" statusId="ORDER_CANCELLED"/>
+<OrderHeader currencyUom="USD" entryDate="2024-02-05 00:00:00.0" orderDate="2024-02-04 03:00:00.0" orderId="HWMDEMO1002" orderName="New Sales Order" orderTypeId="SALES_ORDER" statusId="ORDER_CANCELLED"/>
 
 <OrderRole orderId="HWMDEMO1002" partyId="ofbizSam" roleTypeId="CUSTOMER"/> 
 
